@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="FSP_CORE/FSP_CORE.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="FSP_FILE_MANAGEMENT/FSP_FILE_MANAGEMENT.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
